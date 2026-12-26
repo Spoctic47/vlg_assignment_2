@@ -1,5 +1,3 @@
-"""AdamW, loss, learning-rate scheduling, batches, and generation."""
-
 import math
 import numpy as np
 import torch

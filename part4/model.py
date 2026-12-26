@@ -1,5 +1,3 @@
-"""Decoder-only Transformer, with mathematical operations written explicitly."""
-
 import math
 import torch
 from torch import nn

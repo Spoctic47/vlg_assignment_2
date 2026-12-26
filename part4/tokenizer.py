@@ -1,5 +1,3 @@
-"""A readable byte-level BPE tokenizer."""
-
 import json
 from collections import Counter, defaultdict
 from pathlib import Path

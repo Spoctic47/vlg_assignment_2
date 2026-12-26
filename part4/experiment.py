@@ -1,5 +1,3 @@
-"""Prepare data, train a model, tune AdamW, or sample text."""
-
 import argparse
 import json
 import math
